@@ -1,0 +1,30 @@
+# Clash Royale API
+clash_royale_api_key: "YOUR_CLASH_ROYALE_API_KEY_HERE"
+
+# Telegram Bot
+telegram_bot_token: "YOUR_TELEGRAM_BOT_TOKEN_HERE"
+telegram_chat_id: "YOUR_TELEGRAM_CHAT_ID_HERE"
+
+# Clan Settings
+clan_tag: "#YOURCLANTAG"  # Esempio: #2ABC1234
+
+# War Settings
+war_check_time: "21:00"  # Ora controllo quotidiano (formato 24h)
+timezone: "Europe/Rome"
+
+# Rules Configuration
+consecutive_wars_for_promotion: 2
+consecutive_wars_for_demotion: 2
+attack_ships_allowed: false  # Se false, attaccare navi = richiamo
+
+# Database
+database_path: "data/clan_war_manager.db"
+
+# Optional: AI APIs (DeepSeek, Alibaba)
+deepseek_api_key: ""  # Opzionale per analisi avanzate
+alibaba_api_key: ""   # Opzionale per analisi avanzate
+use_ai_analysis: false
+
+# Logging
+log_level: "INFO"
+log_file: "data/bot.log"
